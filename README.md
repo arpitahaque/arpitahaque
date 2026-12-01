@@ -1,7 +1,7 @@
 # Hi, I'm Arpita Haque 👋
 
 🎓 Computer Information Technology senior (Cybersecurity minor) at Minnesota State University Moorhead
-🩺 Focused on **Health Informatics & Information Systems**
+🩺 Focused on **Health Informatics & Healthcare Data Security**
 🔎 Applying for Fall 2027 funded MS programs (GA/TA/RA)
 
 ---
@@ -20,7 +20,12 @@
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
+**[PHI-Guard](https://github.com/arpitahaque/phi-guard)** — HIPAA-aligned database security & audit toolkit (Python, SQLite)
+- Role-based, minimum-necessary access control with logged break-the-glass emergency access
+- Tamper-evident, SHA-256 hash-chained audit log mapped to the HIPAA Security Rule
+- Insider-threat detection (bulk, after-hours and repeated-denial access) and Safe Harbor de-identification for research exports
+
 **SecurePsych AI** (CSIS 494 Undergraduate Research)
 A FERPA-compliant, on-premise AI assistant built for secure handling of sensitive psychological/health data.
 - Led the **summarization workstream**
@@ -29,17 +34,19 @@ A FERPA-compliant, on-premise AI assistant built for secure handling of sensitiv
 ---
 
 ### 🛠️ Skills
-`SQL` `Linux` `Networking` `Databases` `Data Privacy (FERPA)` `AI/ML Fundamentals`
+`SQL` `Python` `Linux` `Networking` `Databases` `Database Security & Auditing` `HIPAA` `Data Privacy (FERPA)` `AI/ML Fundamentals`
 
 ---
 
 ### 🎯 What I'm Looking For
 Open to connecting with:
-- Faculty in **health informatics / information systems** with funded graduate openings
-- Fellow students and researchers working on **secure/on-prem AI** or **healthcare data systems**
+- Faculty in **information assurance, health informatics, and information systems** with funded graduate openings
+- Fellow students and researchers working on **healthcare data security**, **secure/on-prem AI**, or **healthcare data systems**
 - Opportunities in **data engineering** roles (SQL + Python)
 
 ---
 
 ### 📫 Let's Connect
 Feel free to reach out about research collaborations, funded graduate opportunities, or health informatics projects!
+
+[LinkedIn](https://www.linkedin.com/in/arpitahaque)

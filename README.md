@@ -1,52 +1,63 @@
-# Hi, I'm Arpita Haque 👋
+<h1 align="center">Arpita Haque</h1>
 
-🎓 Computer Information Technology senior (Cybersecurity minor) at Minnesota State University Moorhead
-🩺 Focused on **Health Informatics & Healthcare Data Security**
-🔎 Applying for Fall 2027 funded MS programs (GA/TA/RA)
+<p align="center">
+  <b>Healthcare Data Security · Health Informatics · Database Security & Auditing</b><br>
+  B.S. Computer Information Technology, Cybersecurity minor · Minnesota State University Moorhead (Dec 2026)
+</p>
 
----
-
-### 🧠 About Me
-- Strongest in **SQL/Databases, Linux, and Networking**
-- Interested in low-code, systems-oriented career paths in healthcare tech
-- Currently prepping for GRE (Summer/Fall 2026) and exploring research/thesis-track graduate programs
-
----
-
-### 💼 Experience
-- **IT Helpdesk Intern** — Family HealthCare, Fargo
-- **Senior Public Safety Dispatcher** — MSU Moorhead
-- **Lab Assistant** (x2 roles) — MSU Moorhead
+<p align="center">
+  <a href="https://www.linkedin.com/in/arpitahaque"><img src="https://img.shields.io/badge/LinkedIn-arpitahaque-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:arpitakaiser@gmail.com"><img src="https://img.shields.io/badge/Email-arpitakaiser%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Seeking-Funded%20MS%20(GA%2FRA%2FTA)%20·%20Fall%202027-2EA44F?style=flat" alt="Seeking funded MS">
+</p>
 
 ---
 
-### 🚀 Featured Projects
-**[PHI-Guard](https://github.com/arpitahaque/phi-guard)** — HIPAA-aligned database security & audit toolkit (Python, SQLite)
-- Role-based, minimum-necessary access control with logged break-the-glass emergency access
-- Tamper-evident, SHA-256 hash-chained audit log mapped to the HIPAA Security Rule
-- Insider-threat detection (bulk, after-hours and repeated-denial access) and Safe Harbor de-identification for research exports
+## About
 
-**[SecurePsych AI](https://github.com/SecurePsych-AI/securepsych)** (CSIS 494 Undergraduate Research)
-A FERPA-compliant, on-premise AI assistant built for secure handling of sensitive psychological/health data.
-- Led the **summarization workstream**
-- Focus on privacy-preserving, on-prem AI architecture in a healthcare-adjacent context
+I am a Computer Information Technology senior focused on protecting sensitive health data. My work sits where databases, security and healthcare meet: access control, audit logging, de-identification and privacy-preserving AI.
 
----
+I am applying to research- and thesis-track master's programs for Fall 2027 and am looking for graduate assistantship opportunities in information assurance, health informatics and information systems.
 
-### 🛠️ Skills
-`SQL` `Python` `Linux` `Networking` `Databases` `Database Security & Auditing` `HIPAA` `Data Privacy (FERPA)` `AI/ML Fundamentals`
+## Featured Projects
 
----
+| Project | Description | Stack |
+|---|---|---|
+| **[PHI-Guard](https://github.com/arpitahaque/phi-guard)** | HIPAA-aligned database security and audit toolkit. Minimum-necessary role-based access with logged break-the-glass access, a tamper-evident SHA-256 hash-chained audit log, insider-threat detection, and Safe Harbor de-identification for research exports. Mapped to the HIPAA Security Rule. | Python · SQLite · pytest · GitHub Actions |
+| **[SecurePsych AI](https://github.com/SecurePsych-AI/securepsych)** | CSIS 494 undergraduate research. A FERPA-compliant, on-premise AI assistant for secure handling of sensitive psychological and health data. I led the summarization workstream. | On-prem AI · Privacy engineering |
 
-### 🎯 What I'm Looking For
-Open to connecting with:
-- Faculty in **information assurance, health informatics, and information systems** with funded graduate openings
-- Fellow students and researchers working on **healthcare data security**, **secure/on-prem AI**, or **healthcare data systems**
-- Opportunities in **data engineering** roles (SQL + Python)
+## Experience
 
----
+| Role | Organization |
+|---|---|
+| IT Helpdesk Intern | Family HealthCare, Fargo, ND |
+| Senior Public Safety Dispatcher | Minnesota State University Moorhead |
+| Lab Assistant (two roles) | Minnesota State University Moorhead |
 
-### 📫 Let's Connect
-Feel free to reach out about research collaborations, funded graduate opportunities, or health informatics projects!
+## Skills
 
-[LinkedIn](https://www.linkedin.com/in/arpitahaque)
+**Data & Databases**<br>
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+**Security & Compliance**<br>
+![Database Security](https://img.shields.io/badge/Database%20Security%20%26%20Auditing-555555?style=flat)
+![HIPAA](https://img.shields.io/badge/HIPAA-555555?style=flat)
+![FERPA](https://img.shields.io/badge/FERPA-555555?style=flat)
+![Access Control](https://img.shields.io/badge/Access%20Control-555555?style=flat)
+
+**Systems**<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Networking](https://img.shields.io/badge/Networking-555555?style=flat)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Research Interests
+
+- Auditing and insider-threat detection for electronic health records
+- De-identification and privacy-preserving use of clinical data
+- Secure, on-premise AI for sensitive health information
+
+## Get in Touch
+
+I welcome conversations with faculty who have funded graduate openings, researchers working on healthcare data security, and teams hiring for data or security roles. Reach me on [LinkedIn](https://www.linkedin.com/in/arpitahaque) or at [arpitakaiser@gmail.com](mailto:arpitakaiser@gmail.com).

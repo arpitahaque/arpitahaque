@@ -26,7 +26,7 @@
 - Tamper-evident, SHA-256 hash-chained audit log mapped to the HIPAA Security Rule
 - Insider-threat detection (bulk, after-hours and repeated-denial access) and Safe Harbor de-identification for research exports
 
-**SecurePsych AI** (CSIS 494 Undergraduate Research)
+**[SecurePsych AI](https://github.com/SecurePsych-AI/securepsych)** (CSIS 494 Undergraduate Research)
 A FERPA-compliant, on-premise AI assistant built for secure handling of sensitive psychological/health data.
 - Led the **summarization workstream**
 - Focus on privacy-preserving, on-prem AI architecture in a healthcare-adjacent context

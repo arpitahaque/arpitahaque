@@ -23,7 +23,7 @@ I am applying to research- and thesis-track master's programs for Fall 2027 and 
 
 | Project | Description | Stack |
 |---|---|---|
-| **[PHI-Guard](https://github.com/arpitahaque/phi-guard)** | HIPAA-aligned database security and audit toolkit. Minimum-necessary role-based access with logged break-the-glass access, a tamper-evident SHA-256 hash-chained audit log, insider-threat detection, and Safe Harbor de-identification for research exports. Mapped to the HIPAA Security Rule. | Python · SQLite · pytest · GitHub Actions |
+| **[PHI-Guard](https://github.com/arpitahaque/phi-guard)** | HIPAA-aligned database security and audit toolkit. Minimum-necessary role-based access with logged break-the-glass access, a tamper-evident SHA-256 hash-chained audit log, insider-threat detection, and Safe Harbor de-identification for research exports. Mapped to the HIPAA Security Rule.<br>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24714517.svg)](https://doi.org/10.5281/zenodo.24714517) [![PyPI](https://img.shields.io/pypi/v/phiguard-audit)](https://pypi.org/project/phiguard-audit/) | Python · SQLite · pytest · GitHub Actions |
 | **[SecurePsych AI](https://github.com/SecurePsych-AI/securepsych)** | CSIS 494 undergraduate research; **winner, AI Ignite Student Showcase 2026 (MSUM)**. A FERPA-compliant, on-premise AI assistant for secure handling of sensitive psychological and health data. I led the summarization workstream. | On-prem AI · Privacy engineering |
 
 ## Experience

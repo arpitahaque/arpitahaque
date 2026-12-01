@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/arpitahaque"><img src="https://img.shields.io/badge/LinkedIn-arpitahaque-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:arpitakaiser@gmail.com"><img src="https://img.shields.io/badge/Email-arpitakaiser%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://orcid.org/0009-0001-7853-3611"><img src="https://img.shields.io/badge/ORCID-0009--0001--7853--3611-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
   <img src="https://img.shields.io/badge/Seeking-Funded%20MS%20(GA%2FRA%2FTA)%20·%20Fall%202027-2EA44F?style=flat" alt="Seeking funded MS">
 </p>
 
@@ -60,4 +61,4 @@ I am applying to research- and thesis-track master's programs for Fall 2027 and 
 
 ## Get in Touch
 
-I welcome conversations with faculty who have funded graduate openings, researchers working on healthcare data security, and teams hiring for data or security roles. Reach me on [LinkedIn](https://www.linkedin.com/in/arpitahaque) or at [arpitakaiser@gmail.com](mailto:arpitakaiser@gmail.com).
+I welcome conversations with faculty who have funded graduate openings, researchers working on healthcare data security, and teams hiring for data or security roles. Reach me on [LinkedIn](https://www.linkedin.com/in/arpitahaque), see my [ORCID record](https://orcid.org/0009-0001-7853-3611), or write to [arpitakaiser@gmail.com](mailto:arpitakaiser@gmail.com).

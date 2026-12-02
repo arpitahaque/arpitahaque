@@ -16,7 +16,7 @@
 
 ## About
 
-I am a Computer Information Technology senior focused on protecting sensitive health data. My work sits where databases, security and healthcare meet: access control, audit logging, de-identification and privacy-preserving AI.
+I am a Computer Information Technology senior focused on protecting sensitive health data. My work sits where databases, security and healthcare meet: access control, audit logging, de-identification, email threat analysis and privacy-preserving AI.
 
 I am applying to research- and thesis-track master's programs for Fall 2027 and am looking for graduate assistantship opportunities in information assurance, health informatics and information systems.
 
@@ -25,6 +25,7 @@ I am applying to research- and thesis-track master's programs for Fall 2027 and 
 | Project | Description | Stack |
 |---|---|---|
 | **[PHI-Guard](https://github.com/arpitahaque/phi-guard)** | HIPAA-aligned database security and audit toolkit. Minimum-necessary role-based access with logged break-the-glass access, a tamper-evident SHA-256 hash-chained audit log, insider-threat detection, and Safe Harbor de-identification for research exports. Mapped to the HIPAA Security Rule.<br>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24714517.svg)](https://doi.org/10.5281/zenodo.24714517) [![PyPI](https://img.shields.io/pypi/v/phiguard-audit)](https://pypi.org/project/phiguard-audit/) | Python · SQLite · pytest · GitHub Actions |
+| **[PhishLens](https://github.com/arpitahaque/phishlens)** | Explainable, offline phishing email analyzer. Checks SPF, DKIM and DMARC, look-alike and punycode domains, deceptive links, risky attachments and pressure language, then explains each finding with a 0-100 risk score. Caught 88% of phishing vs 48% for authentication checks alone on a held-out synthetic set, with no false alarms.<br>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24743220.svg)](https://doi.org/10.5281/zenodo.24743220) [![PyPI](https://img.shields.io/pypi/v/phishlens)](https://pypi.org/project/phishlens/) | Python · pytest · GitHub Actions |
 | **[SecurePsych AI](https://github.com/SecurePsych-AI/securepsych)** | CSIS 494 undergraduate research; **winner, AI Ignite Student Showcase 2026 (MSUM)**. A FERPA-compliant, on-premise AI assistant for secure handling of sensitive psychological and health data. I led the summarization workstream. | On-prem AI · Privacy engineering |
 
 ## Experience
@@ -47,6 +48,7 @@ I am applying to research- and thesis-track master's programs for Fall 2027 and 
 ![HIPAA](https://img.shields.io/badge/HIPAA-555555?style=flat)
 ![FERPA](https://img.shields.io/badge/FERPA-555555?style=flat)
 ![Access Control](https://img.shields.io/badge/Access%20Control-555555?style=flat)
+![Email Security](https://img.shields.io/badge/Email%20Security%20%28SPF%2FDKIM%2FDMARC%29-555555?style=flat)
 
 **Systems**<br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
